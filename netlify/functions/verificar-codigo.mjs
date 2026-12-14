@@ -30,8 +30,8 @@ export default async (req) => {
 
   let valido = false;
   try { valido = await confirmarCodigo(tel, codigo); }
-  catch (e) { console.error(e); return json(500, { erro: 'Não foi possível confirmar o código. Tente outra vez.' }); }
-  if (!valido) return json(400, { erro: 'Código errado ou expirado. Confirme ou peça outro.' });
+  catch (e) { console.error(e); return json(500, { erro: 'Não foi possível confirmar o código. Tenta outra vez.' }); }
+  if (!valido) return json(400, { erro: 'Código errado ou expirado. Confirma ou pede outro.' });
 
   const r = b.respostas || {};
   const est = calcularEstimativa(r);

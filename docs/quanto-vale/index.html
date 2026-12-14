@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Quanto vale a sua casa? · Diogo Santos</title>
-<meta name="description" content="Responda a algumas perguntas sobre a sua casa e veja um intervalo de valor com base nas vendas reais do seu concelho (INE). Almeirim, Ribatejo, Lisboa e Sintra.">
-<meta property="og:title" content="Quanto vale a sua casa?">
-<meta property="og:description" content="Um intervalo de valor em 2 minutos, com base nas vendas reais do seu concelho.">
+<title>Quanto vale a tua casa? · Diogo Santos</title>
+<meta name="description" content="Responde a algumas perguntas sobre a tua casa e vê um intervalo de valor com base nas vendas reais do teu concelho (INE). Almeirim, Ribatejo, Lisboa e Sintra.">
+<meta property="og:title" content="Quanto vale a tua casa?">
+<meta property="og:description" content="Um intervalo de valor em 2 minutos, com base nas vendas reais do teu concelho.">
 <meta property="og:image" content="../img/diogo.jpg">
 <link rel="icon" href="../img/logo-dourado.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -138,8 +138,8 @@ footer a{color:rgba(255,255,255,.8)}
 <section class="topo">
   <div class="wrap">
     <p class="eb">Almeirim · Ribatejo · Lisboa · Sintra</p>
-    <h1>Quanto vale a sua <em>casa?</em></h1>
-    <p class="lead">Responda a quatro perguntas. Em 2 minutos vê um intervalo de valor, calculado com as vendas reais do seu concelho.</p>
+    <h1>Quanto vale a tua <em>casa?</em></h1>
+    <p class="lead">Responde a quatro perguntas. Em 2 minutos vês um intervalo de valor, calculado com as vendas reais do teu concelho.</p>
   </div>
 </section>
 
@@ -154,7 +154,7 @@ footer a{color:rgba(255,255,255,.8)}
         <h2>Onde fica a casa?</h2>
         <label for="concelho">Concelho
           <select id="concelho" name="concelho" required>
-            <option value="">Escolha o concelho</option>
+            <option value="">Escolhe o concelho</option>
             <optgroup label="Ribatejo">
               <option value="almeirim">Almeirim</option>
               <option value="alpiarca">Alpiarça</option>
@@ -238,7 +238,7 @@ footer a{color:rgba(255,255,255,.8)}
             <label class="op"><input type="radio" name="estado" value="obras_profundas"><span>Obras profundas<small>telhado, canalização</small></span></label>
           </div>
         </div>
-        <div class="rotulo">Tem algum destes? <small>Escolha os que se aplicam.</small>
+        <div class="rotulo">Tem algum destes? <small>Escolhe os que se aplicam.</small>
           <div class="opcoes">
             <label class="op"><input type="checkbox" name="extras" value="garagem"><span>Garagem</span></label>
             <label class="op"><input type="checkbox" name="extras" value="exterior"><span>Varanda, terraço ou quintal</span></label>
@@ -246,7 +246,7 @@ footer a{color:rgba(255,255,255,.8)}
             <label class="op" data-so="apartamento"><input type="checkbox" name="extras" value="sem_elevador"><span>Prédio sem elevador</span></label>
           </div>
         </div>
-        <div class="rotulo">Quando pensa vender?
+        <div class="rotulo">Quando pensas vender?
           <div class="opcoes">
             <label class="op"><input type="radio" name="prazo" value="ja" required><span>Nos próximos 3 meses</span></label>
             <label class="op"><input type="radio" name="prazo" value="meses"><span>Daqui a 3 a 12 meses</span></label>
@@ -284,7 +284,7 @@ footer a{color:rgba(255,255,255,.8)}
       <!-- 5. Código -->
       <fieldset class="passo" data-passo="5" style="border:0;margin:0">
         <p class="num">Confirmação</p>
-        <h2>Escreva o código que recebeu.</h2>
+        <h2>Escreve o código que recebeste.</h2>
         <p class="ajuda">Enviei um SMS com 6 dígitos para <b id="tel-mostra"></b>. Pode demorar até um minuto.</p>
         <label for="codigo">Código
           <input type="text" id="codigo" class="codigo" name="codigo" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="\d{6}">
@@ -303,13 +303,13 @@ footer a{color:rgba(255,255,255,.8)}
         </div>
         <div class="dados" id="res-dados"></div>
         <div class="porque">
-          <p>Este valor parte da mediana do que se vendeu no concelho nos últimos 12 meses, ajustada à área, ao estado e aos extras da sua casa.</p>
+          <p>Este valor parte da mediana do que se vendeu no concelho nos últimos 12 meses, ajustada à área, ao estado e aos extras da tua casa.</p>
           <p>Não vê a rua, a exposição solar, a vista nem o estado real da cozinha e das casas de banho. É aí que duas casas iguais no papel valem coisas diferentes.</p>
-          <p>Para um preço em que possa confiar, vejo a casa e comparo com vendas reais da sua zona.</p>
+          <p>Para um preço em que possas confiar, vejo a casa e comparo com vendas reais da tua zona.</p>
         </div>
         <div class="diogo">
           <img src="../img/diogo.jpg" alt="Diogo Santos" width="72" height="72">
-          <p><b>Recebi os seus dados.</b> Ligo-lhe ou envio mensagem no próximo dia útil. Se preferir, fale já comigo.</p>
+          <p><b>Recebi os teus dados.</b> Ligo-te ou envio mensagem no próximo dia útil. Se preferires, fala já comigo.</p>
         </div>
         <div class="acoes" style="justify-content:flex-start">
           <a class="btn btn-p" id="res-wa" href="https://wa.me/351916945324" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Marcar visita pelo WhatsApp</a>
@@ -359,25 +359,25 @@ footer a{color:rgba(255,255,255,.8)}
 
   function validar(n){
     if (n === 1) {
-      if (!val('concelho')) return erro('Escolha o concelho.');
-      if (val('concelho') === 'outro' && !val('outroConcelho')) return erro('Escreva o concelho.');
+      if (!val('concelho')) return erro('Escolhe o concelho.');
+      if (val('concelho') === 'outro' && !val('outroConcelho')) return erro('Escreve o concelho.');
     }
     if (n === 2) {
-      if (!val('tipo')) return erro('Escolha apartamento ou moradia.');
-      if (!val('tipologia')) return erro('Escolha a tipologia.');
+      if (!val('tipo')) return erro('Escolhe apartamento ou moradia.');
+      if (!val('tipologia')) return erro('Escolhe a tipologia.');
       var a = +val('area');
-      if (!(a >= 20 && a <= 2000)) return erro('Indique a área útil em m² (entre 20 e 2000).');
-      if (val('tipo') === 'apartamento' && val('andar') === '') return erro('Indique o andar.');
+      if (!(a >= 20 && a <= 2000)) return erro('Indica a área útil em m² (entre 20 e 2000).');
+      if (val('tipo') === 'apartamento' && val('andar') === '') return erro('Indica o andar.');
     }
     if (n === 3) {
-      if (!val('estado')) return erro('Escolha o estado da casa.');
-      if (!val('prazo')) return erro('Diga-me quando pensa vender.');
+      if (!val('estado')) return erro('Escolhe o estado da casa.');
+      if (!val('prazo')) return erro('Diz-me quando pensas vender.');
     }
     if (n === 4) {
-      if (!val('nome')) return erro('Escreva o seu nome.');
-      if (!telOk(val('telemovel'))) return erro('Indique um telemóvel português com 9 dígitos (91, 92, 93 ou 96).');
-      if (val('email') && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val('email'))) return erro('Confirme o email.');
-      if (!$('consentimento').checked) return erro('Para continuar, aceite a política de privacidade.');
+      if (!val('nome')) return erro('Escreve o teu nome.');
+      if (!telOk(val('telemovel'))) return erro('Indica um telemóvel português com 9 dígitos (91, 92, 93 ou 96).');
+      if (val('email') && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val('email'))) return erro('Confirma o email.');
+      if (!$('consentimento').checked) return erro('Para continuar, aceita a política de privacidade.');
     }
     return erro('');
   }
@@ -418,7 +418,7 @@ footer a{color:rgba(255,255,255,.8)}
   async function api(caminho, corpo){
     var r = await fetch('/api/' + caminho, {method:'POST', headers:{'content-type':'application/json'}, body: JSON.stringify(corpo)});
     var d = await r.json().catch(function(){ return {}; });
-    if (!r.ok) throw new Error(d.erro || 'Algo correu mal. Tente outra vez.');
+    if (!r.ok) throw new Error(d.erro || 'Algo correu mal. Tenta outra vez.');
     return d;
   }
   function ocupado(btn, sim, txt){ btn.disabled = sim; if (txt) btn.textContent = txt; }
@@ -472,24 +472,24 @@ footer a{color:rgba(255,255,255,.8)}
   function resultado(est){
     var r = respostas();
     var casa = (r.tipo === 'moradia' ? 'Moradia ' : 'Apartamento ') + r.tipologia + ' · ' + fmt(r.area) + ' m²';
-    var wa = 'Olá Diogo, fiz a estimativa no seu site. ' + casa;
+    var wa = 'Olá Diogo, fiz a estimativa no teu site. ' + casa;
     if (est) {
       $('res-local').textContent = est.concelho + (r.freguesia ? ' · ' + r.freguesia : '');
       $('res-intervalo').innerHTML = fmt(est.minimo) + ' €<span>a</span>' + fmt(est.maximo) + ' €';
       $('res-sub').textContent = casa;
       $('res-dados').innerHTML =
         '<div><b>' + fmt(est.m2Concelho) + ' €</b><small>por m², mediana das vendas em ' + est.concelho + '</small></div>' +
-        '<div><b>' + fmt(est.m2Ajustado) + ' €</b><small>por m², ajustado à sua casa</small></div>' +
+        '<div><b>' + fmt(est.m2Ajustado) + ' €</b><small>por m², ajustado à tua casa</small></div>' +
         '<div><b>' + fmt(Math.round((est.minimo + est.maximo) / 2)) + ' €</b><small>valor central do intervalo</small></div>';
       $('res-fonte').textContent = 'Fonte: ' + est.fonte + '. Estimativa automática e indicativa. Não é uma avaliação bancária nem substitui a visita ao imóvel.';
       wa += ', em ' + est.concelho + '. Deu entre ' + fmt(est.minimo) + ' € e ' + fmt(est.maximo) + ' €. Podemos marcar uma visita?';
     } else {
-      $('res-local').textContent = r.outroConcelho || 'A sua zona';
+      $('res-local').textContent = r.outroConcelho || 'A tua zona';
       $('res-intervalo').textContent = 'Vou ver pessoalmente.';
       $('res-sub').textContent = casa + '. Este concelho ainda não está na calculadora, por isso faço eu as contas.';
       $('res-dados').hidden = true;
       $('res-fonte').textContent = '';
-      wa += ', em ' + (r.outroConcelho || 'outro concelho') + '. Pode dizer-me quanto vale?';
+      wa += ', em ' + (r.outroConcelho || 'outro concelho') + '. Podes dizer-me quanto vale?';
     }
     $('res-wa').href = 'https://wa.me/351916945324?text=' + encodeURIComponent(wa);
   }

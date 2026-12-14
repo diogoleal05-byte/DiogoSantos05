@@ -5,7 +5,7 @@ export default async (req) => {
   const b = await req.json().catch(() => ({}));
   if (b.website) return json(200, { ok: true });            // armadilha para robôs
   const tel = normalizarTelemovel(b.telemovel);
-  if (!tel) return json(400, { erro: 'Indique um telemóvel português (9 dígitos, começa por 91, 92, 93 ou 96).' });
+  if (!tel) return json(400, { erro: 'Indica um telemóvel português (9 dígitos, começa por 91, 92, 93 ou 96).' });
   if (b.consentimento !== true) return json(400, { erro: 'Precisa de aceitar a política de privacidade.' });
   try {
     const r = await enviarCodigo(tel);

@@ -32,8 +32,8 @@ export async function enviarCodigo(tel) {
   if (modoTeste()) return { ok: true };
   const r = await twilio('Verifications', { To: tel, Channel: 'sms', Locale: 'pt' });
   // 60203: demasiadas tentativas para este número.
-  if (r.dados?.code === 60203) return { ok: false, erro: 'Pediu demasiados códigos. Tente daqui a 10 minutos.' };
-  return r.ok ? { ok: true } : { ok: false, erro: 'Não foi possível enviar o SMS. Confirme o número.' };
+  if (r.dados?.code === 60203) return { ok: false, erro: 'Pediste demasiados códigos. Tenta daqui a 10 minutos.' };
+  return r.ok ? { ok: true } : { ok: false, erro: 'Não foi possível enviar o SMS. Confirma o número.' };
 }
 
 export async function confirmarCodigo(tel, codigo) {

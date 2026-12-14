@@ -3,7 +3,7 @@
 Site pessoal (HTML e CSS simples, sem dependências).
 
 - `index.html`: página principal.
-- `quanto-vale/`: página "Quanto vale a sua casa?" (perguntas, código SMS, estimativa).
+- `quanto-vale/`: página "Quanto vale a tua casa?" (perguntas, código SMS, estimativa).
 - `privacidade/`: política de privacidade (RGPD).
 - `img/`: fotos e logotipos.
 
